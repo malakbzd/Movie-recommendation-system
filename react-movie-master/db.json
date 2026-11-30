@@ -75,6 +75,13 @@
         }
       ],
       "id": "Xr5tWIJNBM0"
+    },
+    {
+      "name": "aya",
+      "email": "aya@gmail.com",
+      "password": "123456789",
+      "watchlist": [],
+      "id": "8-LVATiGyPQ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
