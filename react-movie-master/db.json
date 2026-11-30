@@ -80,7 +80,20 @@
       "name": "aya",
       "email": "aya@gmail.com",
       "password": "123456789",
-      "watchlist": [],
+      "watchlist": [
+        {
+          "id": 963,
+          "title": "The Maltese Falcon",
+          "poster": "/bf4o6Uzw5wqLjdKwRuiDrN1xyvl.jpg",
+          "status": "watched"
+        },
+        {
+          "id": 128,
+          "title": "Princess Mononoke",
+          "poster": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
+          "status": "watched"
+        }
+      ],
       "id": "8-LVATiGyPQ"
     }
   ],
