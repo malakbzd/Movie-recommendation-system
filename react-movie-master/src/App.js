@@ -17,8 +17,8 @@ function App() {
         render={(props) => (
           <>
             <Header {...props} />
-            <Route />
-            <Fouter/>  
+            <Routes/>
+            <Footer/>  
           </>
         )}
       />
