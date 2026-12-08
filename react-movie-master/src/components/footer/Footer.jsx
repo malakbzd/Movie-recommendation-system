@@ -1,7 +1,6 @@
 
 import React from "react";
 import "./footer.scss";
-
 import { Link } from "react-router-dom";
 
 import bg from "./../../assets/footer-bg.jpg";
@@ -16,7 +15,13 @@ const Footer = () => {
         <div className="footer__content__logo">
           <div className="logo">
             <img src={logo} alt="logo" />
+
             <Link to={`/${Config.HOME_PAGE}`}>MovieLens</Link>
+
+            <Link to={`/${Config.HOME_PAGE}`}>
+              MovieLens
+            </Link>
+
           </div>
         </div>
       </div>
