@@ -1,5 +1,5 @@
-@use "../../scss/" as *;
 
+@use "../../scss/" as *;
 
 .logo {
   /* Scales fluidly between 1.5rem (mobile) and 2.3rem (desktop) */
@@ -10,13 +10,10 @@
 
   img {
     margin-right: 1px;
-    /* Scales fluidly between 30px (mobile) and 100px (desktop) based on viewport width */
     width: clamp(30px, 8vw, 100px);
-    transition: width 0.3s ease; // Smooths out changes if needed
+    transition: width 0.3s ease;
 
     @include mobile {
-      // You can keep or remove this block since clamp() handles it automatically now, 
-      // but keeping it ensures a hard fallback if needed.
       margin-right: 0;
     }
   }
@@ -94,20 +91,19 @@
         margin-left: 0;
       }
 
-      /* --- ADJUSTED MOBILE STYLES FOR NAV ITEMS --- */
+      /* ADJUSTED MOBILE STYLES FOR NAV ITEMS */
       li {
-        font-size: 1.2rem; // Smaller font size for mobile bottom bar
+        font-size: 1.2rem;
         padding: 0;
 
-        // Optional: remove underline effect on mobile if it clutters the bottom bar
         &:after {
-          display: none; 
+          display: none;
         }
       }
     }
   }
 
-  /* --- AUTH STYLES --- */
+  /* AUTH STYLES */
   &__auth {
     @include flex(center, unset);
     gap: 1.5rem;
@@ -137,7 +133,55 @@
     }
 
     @include mobile {
-      display: none; 
+      display: none;
     }
+  }
+}
+
+/* SCROLL TO TOP BUTTON */
+
+.scroll-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background-color: $main-color;
+  color: #fff;
+
+  font-size: 30px;
+  font-weight: bold;
+
+  cursor: pointer;
+  z-index: 9999;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+
+  transition: all 0.3s ease;
+
+  &:hover {
+    opacity: 0.85;
+    transform: translateY(-5px);
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+
+  @include mobile {
+    width: 42px;
+    height: 42px;
+    bottom: 75px;
+    right: 20px;
+    font-size: 26px;
   }
 }
