@@ -41,8 +41,9 @@
 .movie-genre {
   position: relative;
   width: 100%;
-  max-width: 500px;
+  max-width: 800px;
   margin: 0 auto;
+  min-height: 70px;
 
 select {
     width: 100%;

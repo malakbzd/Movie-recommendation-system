@@ -18,10 +18,6 @@ const Footer = () => {
 
             <Link to={`/${Config.HOME_PAGE}`}>MovieLens</Link>
 
-            <Link to={`/${Config.HOME_PAGE}`}>
-              MovieLens
-            </Link>
-
           </div>
         </div>
       </div>
