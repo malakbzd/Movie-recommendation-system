@@ -82,7 +82,7 @@ The project uses movie ratings and movie information to train and evaluate the r
 
 The dataset contains information about users, movies, ratings, and genres.
 
-**Dataset source:** [Insert the dataset link here]
+**Dataset source:** https://www.kaggle.com/datasets/ayushimishra2809/movielens-dataset
 
 The raw and processed data are organized in the `Backend/data/` directory.
 
