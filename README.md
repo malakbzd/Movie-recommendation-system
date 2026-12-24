@@ -82,7 +82,7 @@ The project uses movie ratings and movie information to train and evaluate the r
 
 The dataset contains information about users, movies, ratings, and genres.
 
-**Dataset source:** [Insert the dataset link here]
+**Dataset source:** https://www.kaggle.com/datasets/ayushimishra2809/movielens-dataset
 
 The raw and processed data are organized in the `Backend/data/` directory.
 
@@ -179,8 +179,6 @@ cd Backend
 ```bash
 pip install -r requirements.txt
 ```
-
-If a `requirements.txt` file is not provided, install the required libraries listed in the project dependencies.
 
 **Note:** The Python backend contains the data preprocessing and model development components. The project does not implement a dedicated recommendation REST API.
 
