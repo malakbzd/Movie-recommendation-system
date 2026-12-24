@@ -1,0 +1,16 @@
+# Movie Recommendation System - Python dependencies
+# Tested project environment: Python 3.12.4
+
+numpy==2.2.3
+pandas==2.2.3
+scikit-learn==1.6.1
+scikit-surprise==1.1.5
+torch==2.9.1
+mlflow==3.18.0
+pyspark==4.2.0
+
+matplotlib
+seaborn
+joblib
+jupyter
+ipython
