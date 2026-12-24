@@ -178,7 +178,7 @@ cd Backend
 
 ```bash
 pip install -r requirements.txt
-
+```
 
 **Note:** The Python backend contains the data preprocessing and model development components. The project does not implement a dedicated recommendation REST API.
 
