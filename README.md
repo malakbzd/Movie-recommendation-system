@@ -178,9 +178,7 @@ cd Backend
 
 ```bash
 pip install -r requirements.txt
-```
 
-If a `requirements.txt` file is not provided, install the required libraries listed in the project dependencies.
 
 **Note:** The Python backend contains the data preprocessing and model development components. The project does not implement a dedicated recommendation REST API.
 
